@@ -2,7 +2,7 @@
 
 **CardioPulse AI** is an end-to-end machine learning pipeline and interactive clinical decision-support dashboard built to estimate cardiovascular disease (CVD) risk, stratify patient cohorts, and simulate patient-specific risk interventions using calibrated gradient boosting and SHAP explainability.
 
-* **Live Dashboard:** `<your-streamlit-app-url>`
+* **Live Dashboard:** https://cardiopulse-aigit-epdtbwtrk2wmf6qhli35df.streamlit.app/
 * **Training Notebook:** [cardio_risk_training.ipynb](https://github.com/pandeyajay01681-glitch/CardioPulse-AI/blob/main/cardio_risk_training.ipynb)
 * **GitHub Repository:** [pandeyajay01681-glitch/CardioPulse-AI](https://github.com/pandeyajay01681-glitch/CardioPulse-AI)
 
