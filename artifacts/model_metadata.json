@@ -1,0 +1,146 @@
+{
+  "dataset_rows": 308774,
+  "roc_auc": 0.841,
+  "pr_auc": 0.3164,
+  "brier_score": 0.0633,
+  "optimal_threshold_pct": 10.4,
+  "cat_cols": [
+    "General_Health",
+    "Checkup",
+    "Exercise",
+    "Skin_Cancer",
+    "Other_Cancer",
+    "Depression",
+    "Diabetes",
+    "Arthritis",
+    "Sex",
+    "Age_Category",
+    "Smoking_History"
+  ],
+  "num_cols": [
+    "Height_(cm)",
+    "Weight_(kg)",
+    "BMI",
+    "Alcohol_Consumption",
+    "Fruit_Consumption",
+    "Green_Vegetables_Consumption",
+    "FriedPotato_Consumption",
+    "Alcohol_Risk_Flag",
+    "Diet_Quality_Score"
+  ],
+  "categories": {
+    "General_Health": [
+      "Excellent",
+      "Fair",
+      "Good",
+      "Poor",
+      "Very Good"
+    ],
+    "Checkup": [
+      "5 or more years ago",
+      "Never",
+      "Within the past 2 years",
+      "Within the past 5 years",
+      "Within the past year"
+    ],
+    "Exercise": [
+      "No",
+      "Yes"
+    ],
+    "Skin_Cancer": [
+      "No",
+      "Yes"
+    ],
+    "Other_Cancer": [
+      "No",
+      "Yes"
+    ],
+    "Depression": [
+      "No",
+      "Yes"
+    ],
+    "Diabetes": [
+      "No",
+      "No, pre-diabetes or borderline diabetes",
+      "Yes",
+      "Yes, but female told only during pregnancy"
+    ],
+    "Arthritis": [
+      "No",
+      "Yes"
+    ],
+    "Sex": [
+      "Female",
+      "Male"
+    ],
+    "Age_Category": [
+      "18-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80+"
+    ],
+    "Smoking_History": [
+      "No",
+      "Yes"
+    ]
+  },
+  "global_shap": [
+    {
+      "feature": "Age_Category",
+      "mean_abs_shap": 0.8811073315813359
+    },
+    {
+      "feature": "General_Health",
+      "mean_abs_shap": 0.4218456921776878
+    },
+    {
+      "feature": "Sex",
+      "mean_abs_shap": 0.29856379832736196
+    },
+    {
+      "feature": "Smoking_History",
+      "mean_abs_shap": 0.1917964285365646
+    },
+    {
+      "feature": "Arthritis",
+      "mean_abs_shap": 0.18975373237073073
+    },
+    {
+      "feature": "Diabetes",
+      "mean_abs_shap": 0.16167882000548692
+    },
+    {
+      "feature": "Depression",
+      "mean_abs_shap": 0.0846321423081841
+    },
+    {
+      "feature": "Checkup",
+      "mean_abs_shap": 0.07733702849950738
+    },
+    {
+      "feature": "Alcohol_Consumption",
+      "mean_abs_shap": 0.07107392996860061
+    },
+    {
+      "feature": "BMI",
+      "mean_abs_shap": 0.038005560349648644
+    },
+    {
+      "feature": "FriedPotato_Consumption",
+      "mean_abs_shap": 0.03236868498700276
+    },
+    {
+      "feature": "Weight_(kg)",
+      "mean_abs_shap": 0.026135857484620852
+    }
+  ]
+}
