@@ -31,3 +31,6 @@ CardioPulse-AI/
     ├── cardio_model.joblib      # Serialized preprocessing pipeline, calibrated model & SHAP explainer
     ├── model_metadata.json      # Validation metrics, thresholds & feature schema
     └── dashboard_sample.parquet # Scored validation cohort sample for fast dashboard rendering
+
+## AUTHOR NAME
+AJAY PANDEY
