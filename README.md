@@ -33,4 +33,5 @@ CardioPulse-AI/
     └── dashboard_sample.parquet # Scored validation cohort sample for fast dashboard rendering
 
 ## AUTHOR NAME
-AJAY PANDEY
+
+AJAY PNADEY
